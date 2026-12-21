@@ -1,0 +1,17 @@
+# secrets / local config — never commit
+*.jks
+*.keystore
+local.properties
+*_credentials.txt
+admin_credentials.txt
+ssh_credentials.txt
+
+# build artifacts
+backend/public/dist/
+*.aar
+*.apk
+node_modules/
+.dart_tool/
+.gradle/
+.cxx/
+build/

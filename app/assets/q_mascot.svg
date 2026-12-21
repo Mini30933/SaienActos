@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- 主体果冻渐变（液态玻璃蓝） -->
+    <linearGradient id="qBody" x1="18%" y1="5%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#a5e4ff"/>
+      <stop offset="38%" stop-color="#5ec2ff"/>
+      <stop offset="72%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <!-- 顶部玻璃高光 -->
+    <linearGradient id="qGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <!-- 底部折射反光 -->
+    <radialGradient id="qRefract" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#e0f7ff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e0f7ff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 外发光 -->
+    <radialGradient id="qHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#60c8ff" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#60c8ff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#60c8ff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 腮红 -->
+    <radialGradient id="qBlush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8fb1" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#ff8fb1" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 眼睛 -->
+    <linearGradient id="qEye" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0b1e4b"/>
+    </linearGradient>
+    <!-- 小徽章圆环 -->
+    <linearGradient id="qRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景光晕 -->
+  <circle cx="120" cy="122" r="112" fill="url(#qHalo)"/>
+
+  <!-- 果冻本体：软乎乎的圆润果冻块（略微上窄下宽，像小团子） -->
+  <path fill="url(#qBody)" d="M120 26c37.5 0 66.5 12.2 76.8 37.9 7.2 18 5.5 39.6 9.2 58.1 3.4 17.1 8 32.4 1.6 49.8-8.6 23.5-41.2 39.2-87.6 39.2s-79-15.7-87.6-39.2c-6.4-17.4-1.8-32.7 1.6-49.8 3.7-18.5 2-40.1 9.2-58.1C53.5 38.2 82.5 26 120 26Z"/>
+  <!-- 玻璃内描边 -->
+  <path fill="none" stroke="#ffffff" stroke-opacity="0.72" stroke-width="4.5" stroke-linejoin="round" d="M120 26c37.5 0 66.5 12.2 76.8 37.9 7.2 18 5.5 39.6 9.2 58.1 3.4 17.1 8 32.4 1.6 49.8-8.6 23.5-41.2 39.2-87.6 39.2s-79-15.7-87.6-39.2c-6.4-17.4-1.8-32.7 1.6-49.8 3.7-18.5 2-40.1 9.2-58.1C53.5 38.2 82.5 26 120 26Z"/>
+  <!-- 顶部玻璃高光 -->
+  <ellipse cx="112" cy="56" rx="62" ry="24" fill="url(#qGloss)"/>
+  <ellipse cx="74" cy="62" rx="12" ry="5.5" transform="rotate(-18 74 62)" fill="#ffffff" fill-opacity="0.85"/>
+  <!-- 底部折射反光 -->
+  <ellipse cx="120" cy="182" rx="66" ry="22" fill="url(#qRefract)"/>
+
+  <!-- 腮红 -->
+  <ellipse cx="66" cy="134" rx="17" ry="10.5" fill="url(#qBlush)"/>
+  <ellipse cx="174" cy="134" rx="17" ry="10.5" fill="url(#qBlush)"/>
+
+  <!-- 大眼睛 -->
+  <ellipse cx="90" cy="112" rx="15.5" ry="18.5" fill="url(#qEye)"/>
+  <ellipse cx="150" cy="112" rx="15.5" ry="18.5" fill="url(#qEye)"/>
+  <!-- 眼睛高光（玻璃珠反光） -->
+  <ellipse cx="84.5" cy="103.5" rx="6" ry="7.2" fill="#ffffff"/>
+  <circle cx="96.5" cy="119.5" r="3.2" fill="#ffffff" fill-opacity="0.92"/>
+  <ellipse cx="144.5" cy="103.5" rx="6" ry="7.2" fill="#ffffff"/>
+  <circle cx="156.5" cy="119.5" r="3.2" fill="#ffffff" fill-opacity="0.92"/>
+  <!-- 眼睛下缘的一抹蓝光 -->
+  <path d="M78 127c5 6.5 19 6.5 24 0" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M138 127c5 6.5 19 6.5 24 0" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 嘴巴：小小的 w 形微笑 -->
+  <path d="M104 143c4.5 8.5 11.5 8.5 16 0 4.5 8.5 11.5 8.5 16 0" fill="none" stroke="#12306e" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 闪光星星 -->
+  <path d="M196 46l4.2 10.3L210.5 60.5l-10.3 4.2L196 75l-4.2-10.3L181.5 60.5l10.3-4.2Z" fill="#7dd3fc"/>
+  <path d="M40 40l2.9 7.1L50 50l-7.1 2.9L40 60l-2.9-7.1L30 50l7.1-2.9Z" fill="#a5e4ff"/>
+  <circle cx="205" cy="118" r="4" fill="#bae6fd"/>
+  <circle cx="24" cy="118" r="3" fill="#bae6fd"/>
+  <circle cx="216" cy="152" r="2.8" fill="#93c5fd"/>
+</svg>

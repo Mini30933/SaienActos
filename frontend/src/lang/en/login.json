@@ -1,0 +1,22 @@
+{
+  "login_to": "Login to the",
+  "username-tips": "Input your username",
+  "password-tips": "Input your password",
+  "otp-tips": "Input your OTP Code",
+  "remember": "Stay signed in for 7 days",
+  "forget": "Forget password?",
+  "forget_url": "https://doc.oplist.org/faq/howto#how-to-get-password-if-i-forget-it",
+  "clear": "Clear",
+  "login": "Login",
+  "use_guest": "Browse as a guest",
+  "success": "Login successfully",
+  "captcha-tips": "Enter captcha",
+  "captcha-refresh": "Click to refresh captcha",
+  "register": "Register",
+  "go-register": "No account? Register now",
+  "back-to-login": "Have an account? Back to login",
+  "confirm-password-tips": "Confirm your password",
+  "register-tips": "Please enter username and password",
+  "password-not-match": "Passwords do not match",
+  "register-success": "Registered successfully"
+}
