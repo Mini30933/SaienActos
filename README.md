@@ -51,7 +51,7 @@ flutter build apk --release --split-per-abi --target-platform android-arm64
 | 贡献者 | 角色 |
 | --- | --- |
 | [Mini30933](https://github.com/Mini30933) | 主要开发（写代码） |
-| XNSaien | 策划 |
+| [@XNSaien](https://github.com/XNSaien) | 策划 |
 
 ## 许可证
 
